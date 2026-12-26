@@ -6,7 +6,7 @@
   <img src="installer/src-tauri/icons/icon.png" alt="LiteLoaderCC" width="180" height="180">
 </p>
 
-<p align="center"><strong>Extend Claude Desktop with plugins. See what it checks on your computer.</strong></p>
+<p align="center"><strong>Plugins for Claude Desktop. Fuck Claude!</strong></p>
 
 <p align="center">
   <a href="#why-i-built-this">Why I built this</a> ·
@@ -17,15 +17,21 @@
   <a href="#before-you-install">Risks</a>
 </p>
 
+<p align="center">
+  <img src="docs/images/panel.png" alt="LiteLoaderCC plugin loader home: versions, plugin switches and update checks" width="860">
+</p>
+<p align="center"><sub>Plugin loader home UI: versions, plugin switches and update checks</sub></p>
+
+<p align="center">
+  <img src="docs/images/installer.png" alt="LiteLoaderCC installer: Claude Desktop injection switch and live logs" width="520">
+</p>
+<p align="center"><sub>Installer UI: one-click injection / restore with live logs</sub></p>
+
 ## Why I built this
 
-I asked an AI assistant for help with my code. Why did it need to know my motherboard model, my graphics driver version, or how often I pressed a key in its window?
+Long story short: Fuck Claude!
 
-I found [five ways Claude Desktop reports data](docs/field-reference.md#desktop). The one that bothered me most was a device check called **`umber-finch`**. Part of the collection code ships in an encrypted file on your computer. The server supplies the key. In the version I examined, I couldn't find a separate setting to turn that check off.
-
-**Fuck Claude!** I shouldn't have to read code to find out what an app checks on my own computer.
-
-So I built **LiteLoaderCC**, an open-source plugin framework for Claude Desktop. Its [Anti Check](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck/blob/main/README.en.md) plugin shows the checks and the values observed locally. You can manage your own plugins in the same panel.
+I built **LiteLoaderCC**, an open-source plugin framework for Claude Desktop. Its [Anti Check](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck/blob/main/README.en.md) plugin shows the checks and the values observed locally. You can manage your own plugins in the same panel.
 
 ## What Claude checks
 
@@ -43,16 +49,10 @@ An [offline test (Chinese)](docs/device-check-umber-finch-conclusions.md#6-离�
 
 The installer has its own window for status and logs. To view checks or manage plugins, open the panel inside Claude.
 
-<table>
-  <tr>
-    <td width="40%"><img src="docs/images/login.png" alt="The Set up LiteLoaderCC plugins button on the sign-in screen"></td>
-    <td width="60%"><img src="docs/images/panel.png" alt="The LiteLoaderCC panel shows runtime versions above the list of loaded plugins"></td>
-  </tr>
-  <tr>
-    <td align="center">① Open the panel before signing in</td>
-    <td align="center">② Check versions and manage plugins inside Claude</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/login.png" alt="The Set up LiteLoaderCC plugins button on the sign-in screen" width="300">
+</p>
+<p align="center">The LiteLoaderCC entry below the Claude sign-in form</p>
 
 1. **Open the panel.** Choose **Set up LiteLoaderCC plugins** on the sign-in screen. Already signed in? Look for **LiteLoaderCC** in Claude's settings.
 2. **View device checks.** Install [Anti Check](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck/blob/main/README.en.md) into the plugins folder, then select **Anti Check** in the sidebar. By default, the panel shows the original values observed on your computer. It's not a record of what the server received.

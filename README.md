@@ -6,7 +6,7 @@
   <img src="installer/src-tauri/icons/icon.png" alt="LiteLoaderCC" width="180" height="180">
 </p>
 
-<p align="center"><strong>给 Claude Desktop 装上插件，把设备检查摆到明面上。</strong></p>
+<p align="center"><strong>给 Claude Desktop 装上插件，Fuck Claude！</strong></p>
 
 <p align="center">
   <a href="#为什么做这个">为什么做这个</a> ·
@@ -17,15 +17,21 @@
   <a href="#风险">风险</a>
 </p>
 
+<p align="center">
+  <img src="docs/images/panel.png" alt="LiteLoaderCC 插件加载器首页：版本信息、插件开关与检查更新" width="860">
+</p>
+<p align="center"><sub>插件加载器首页 UI：版本、插件开关与检查更新</sub></p>
+
+<p align="center">
+  <img src="docs/images/installer.png" alt="LiteLoaderCC 安装器：Claude Desktop 注入开关与运行日志" width="520">
+</p>
+<p align="center"><sub>安装器 UI：一键注入 / 恢复，实时查看运行日志</sub></p>
+
 ## 为什么做这个
 
-我装了个 AI 助手，为什么它要查我的主板型号、显卡驱动，甚至我在窗口里敲了几次键盘？
+不多说了，Fuck Claude！
 
-我在 Claude Desktop 里找到了[五条上报途径](docs/desktop-privacy-guide.md#五种上报通道)。最让我火大的是那套叫 **`umber-finch`** 的设备检查：它把一部分采集逻辑放在本地加密文件里，密钥由服务端下发。我翻遍了这个版本的设置，也没找到能单独关掉它的地方。
-
-**Fuck Claude!** 想知道自己的电脑被查了什么，凭什么还得先学会读代码？
-
-所以我写了 **LiteLoaderCC**，一个给 Claude Desktop 用的开源插件框架。我做的核心插件叫 [Anti Check](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck/blob/main/README.md)，把设备检查项和本机取值放到面板里。你也可以在这里管理自己的插件。
+我写了 **LiteLoaderCC**，一个给 Claude Desktop 用的开源插件框架。我做的核心插件叫 [Anti Check](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck/blob/main/README.md)，把设备检查项和本机取值放到面板里。你也可以在这里管理自己的插件。
 
 ## Claude 采集了什么
 
@@ -43,16 +49,10 @@
 
 安装器是独立窗口，用来看安装状态和运行日志。平时看数据、管理插件，打开 Claude 里的面板就行。
 
-<table>
-  <tr>
-    <td width="40%"><img src="docs/images/login.png" alt="Claude 登录页下方的「设置 LiteLoaderCC 插件」按钮"></td>
-    <td width="60%"><img src="docs/images/panel.png" alt="LiteLoaderCC 面板上方是运行环境版本，下方是已加载的插件"></td>
-  </tr>
-  <tr>
-    <td align="center">① 登录前就能打开</td>
-    <td align="center">② 在 Claude 里看版本、管理插件</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/login.png" alt="Claude 登录页下方的「设置 LiteLoaderCC 插件」按钮" width="360">
+</p>
+<p align="center">登录页下方的 LiteLoaderCC 入口</p>
 
 1. **打开面板。** 登录页点「设置 LiteLoaderCC 插件」。已经登录了，就在 Claude 设置里找「LiteLoaderCC」。
 2. **查看检查项。** 把 [Anti Check](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck/blob/main/README.md) 放进插件目录后，左侧选 **Anti Check**，默认只展示原始值。这里看到的是本机取值，不是服务器的接收记录。
