@@ -80,3 +80,7 @@ LiteLoaderCC is an independent project, not affiliated with Anthropic. The insta
 ## License
 
 [AGPL-3.0](LICENSE). Claude code excerpts quoted for analysis in `docs/`, `android/`, and `lab/` belong to Anthropic and are not covered by this license. Claude is a trademark of Anthropic.
+
+---
+
+<p align="center"><strong>Community links</strong> · <a href="https://linux.do/">LINUX DO</a></p>
